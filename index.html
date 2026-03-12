@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter-Strike 2 (CS2)</title>
+    <style>
+        /* CSS - Estilos da página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e1e1e;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #222;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            color: #ff6f00;
+        }
+
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .content h2 {
+            font-size: 2rem;
+        }
+
+        .button {
+            background-color: #ff6f00;
+            border: none;
+            padding: 10px 20px;
+            color: #fff;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #ff4500;
+        }
+
+        .game-info {
+            margin-top: 30px;
+            text-align: left;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .info-text {
+            margin-bottom: 10px;
+        }
+
+        #effect {
+            display: none;
+            color: #ff6f00;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <div class="header">
+        <h1>Counter-Strike 2 (CS2)</h1>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="content">
+        <h2>Bem-vindo ao mundo de Counter-Strike 2</h2>
+        <button class="button" onclick="startGame()">Clique para Saber Mais!</button>
+
+        <div id="effect"></div>
+
+        <!-- Informações do Jogo -->
+        <div class="game-info">
+            <p class="info-text">Counter-Strike 2 é a nova versão do famoso jogo de tiro em primeira pessoa da Valve.</p>
+            <p class="info-text">Com gráficos melhorados, novos mapas e mecânicas refinadas, CS2 promete ser a evolução definitiva de CS:GO.</p>
+            <p class="info-text">Prepare-se para a ação e jogue com seus amigos em emocionantes partidas multiplayer!</p>
+        </div>
+    </div>
+
+    <!-- JavaScript - Interatividade -->
+    <script>
+        function startGame() {
+            const effect = document.getElementById('effect');
+            effect.style.display = 'block';  // Exibe o efeito de texto
+            effect.innerHTML = "Você entrou no mundo de CS2! Prepare-se para a batalha!";
+            setTimeout(() => {
+                effect.innerHTML = "O jogo está prestes a começar...";
+            }, 3000); // Alterar texto após 3 segundos
+        }
+    </script>
+
+</body>
+</html>
